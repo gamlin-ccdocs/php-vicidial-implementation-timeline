@@ -1,0 +1,31 @@
+{
+    "name": "vicistack/vicidial-implementation-timeline",
+    "description": "VICIdial Optimization: What the First 2 Weeks Look Like (Day by Day)",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "vicidial",
+        "implementation",
+        "timeline"
+    ],
+    "homepage": "https://vicistack.com/blog/vicidial-implementation-timeline/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\VicidialImplementationTimeline\\": "src/"
+        }
+    }
+}
